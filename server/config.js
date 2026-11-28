@@ -1,0 +1,6 @@
+module.exports = {
+  PORT: +process.env.PORT || 3000, HOST: process.env.HOST || '0.0.0.0',
+  TICK: 30, SNAP_EVERY: 2, MAX_ROOMS: 200, MAX_HUMANS: 20, MAX_SQUAD: 5,
+  COUNTDOWN: process.env.TA_FAST ? 1 : 5, PLANE_TIME: process.env.TA_FAST ? 5 : 28, GRACE_MS: 60000, ROOM_IDLE_MS: 300000,
+  JOIN_FAILS_PER_MIN: 8, PUBLIC_WAIT: process.env.TA_FAST ? 5 : 25, MAX_PUBLIC: 12, MAX_CONN_PER_IP: 12, ROOMS_PER_IP_MIN: 6
+};

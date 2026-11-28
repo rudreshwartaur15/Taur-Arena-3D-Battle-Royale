@@ -1,0 +1,3 @@
+{ "name": "taur-arena-3d", "version": "0.1.0", "private": true, "description": "TAUR ARENA 3D - browser battle royale with Node.js multiplayer server (zero dependencies)",
+  "main": "server/index.js", "engines": { "node": ">=18" },
+  "scripts": { "start": "node server/index.js", "test": "node tests/world.test.js && node tests/match.test.js && node tests/net.test.js" } }
