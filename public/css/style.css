@@ -67,3 +67,5 @@ body.menu-open #hud,body.menu-open #touch{display:none}
 #items2{display:flex;gap:8px;font-size:13px}#items2 span{display:flex;align-items:center;gap:4px;background:#0a101ccc;padding:2px 8px;border-radius:8px}#items2 img{height:20px}
 #tBoost{right:240px;bottom:max(60px,env(safe-area-inset-bottom));width:42px;height:42px;background:#1565c099;font-size:18px}
 #cross.ads i{width:7px;height:7px;left:-3.5px;top:-3.5px;background:#ff2b2b;border-color:#fff}
+
+.about{max-width:640px;color:var(--mut);font-size:12px;text-align:center}.about h2{font-size:13px;letter-spacing:.06em;margin:0 0 4px}.about p{margin:0}

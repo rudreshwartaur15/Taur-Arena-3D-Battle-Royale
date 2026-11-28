@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taur-arena-3d-battle-royale.onrender.com/sitemap.xml
